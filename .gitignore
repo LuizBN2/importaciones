@@ -1,0 +1,10 @@
+#Entorno virtual
+env/
+#archivos varios no necesarios para la ejecucion 
+DEPURACION/
+#antiguos
+requirements_malo.txt
+clean_data/
+
+#Archivos temporales de python
+__pycache__/
